@@ -1,0 +1,15 @@
+# Cyphr Skin
+
+> Cyphr Skin is an Indian company that makes an AI skin analysis machine for salons and skin clinics. It photographs the face under three kinds of light, turns the images into an easy-to-read report, and suggests facials, products and a morning and night routine from it.
+
+## Pages
+
+- [AI skin analysis your clients can see](https://cyphrskin.com/): Cyphr Skin makes an AI skin analysis machine for salons and clinics in India: a three-light facial scan, a clear report and matched facial recommendations.
+- [What is AI skin analysis?](https://cyphrskin.com/ai-skin-analysis/): AI skin analysis uses software to score facial images for texture, pores, pigmentation and more. See how it works, how accurate it is and what it can't do.
+- [The Cyphr Skin facial skin analysis machine](https://cyphrskin.com/skin-analysis-machine/): See the Cyphr Skin facial skin analysis machine: visible, cross-polarised and UV images, zone-by-zone scores, facial suggestions and a home-care routine.
+- [VISIA skin analysis machine: what it does and how Cyphr Skin compares](https://cyphrskin.com/visia-skin-analysis-machine/): What the VISIA skin analysis machine measures, who makes it, and how it compares with Cyphr Skin for salons and clinics in India. Sources included.
+- [AI skin science: how light and AI read the skin](https://cyphrskin.com/ai-skin-science/): The science behind AI skin analysis: what visible, cross-polarised and UV light show, what research supports, and where AI scores can go wrong.
+- [AI skin analysis for salons](https://cyphrskin.com/ai-skin-analysis-for-salons/): How salons use AI skin analysis to explain facials, recommend home care and measure bookings, with a simple client script and a way to track results.
+- [Skin analysis machine price in India: what you are paying for](https://cyphrskin.com/skin-analysis-machine-price-india/): What decides the price of a skin analysis machine in India: imaging, software, per-scan fees, training and warranty. Includes a cost formula and checklist.
+- [About Cyphr Skin](https://cyphrskin.com/about/): Cyphr Skin was co-founded by Akanksha Jain and Manav Jain in Delhi NCR to make skin consultations clearer for salons, clinics and their clients.
+- [Contact Cyphr Skin](https://cyphrskin.com/contact/): Contact Cyphr Skin about an AI skin analysis machine for your salon or clinic. Message us on WhatsApp, call or email the team in Delhi NCR.
