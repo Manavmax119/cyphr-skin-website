@@ -4,12 +4,51 @@
 
 ## Pages
 
-- [AI skin analysis your clients can see](https://cyphrskin.com/): Cyphr Skin makes an AI skin analysis machine for salons and clinics in India: a three-light facial scan, a clear report and matched facial recommendations.
-- [What is AI skin analysis?](https://cyphrskin.com/ai-skin-analysis/): AI skin analysis uses software to score facial images for texture, pores, pigmentation and more. See how it works, how accurate it is and what it can't do.
-- [The Cyphr Skin facial skin analysis machine](https://cyphrskin.com/skin-analysis-machine/): See the Cyphr Skin facial skin analysis machine: visible, cross-polarised and UV images, zone-by-zone scores, facial suggestions and a home-care routine.
-- [VISIA skin analysis machine: what it does and how Cyphr Skin compares](https://cyphrskin.com/visia-skin-analysis-machine/): What the VISIA skin analysis machine measures, who makes it, and how it compares with Cyphr Skin for salons and clinics in India. Sources included.
-- [AI skin science: how light and AI read the skin](https://cyphrskin.com/ai-skin-science/): The science behind AI skin analysis: what visible, cross-polarised and UV light show, what research supports, and where AI scores can go wrong.
+- [The AI skin analysis machine for salons and skin clinics](https://cyphrskin.com/): Cyphr Skin makes an AI skin analysis machine for salons and clinics in India: a three-light facial scan, a clear report and matched facial recommendations.
+- [The Cyphr Skin facial skin analysis machine](https://cyphrskin.com/skin-analysis-machine/): See what the Cyphr Skin facial skin analysis machine does: visible, cross-polarised and UV images, zone-by-zone scores, facial suggestions and a home routine.
 - [AI skin analysis for salons](https://cyphrskin.com/ai-skin-analysis-for-salons/): How salons use AI skin analysis to explain facials, recommend home care and measure bookings, with a simple client script and a way to track results.
-- [Skin analysis machine price in India: what you are paying for](https://cyphrskin.com/skin-analysis-machine-price-india/): What decides the price of a skin analysis machine in India: imaging, software, per-scan fees, training and warranty. Includes a cost formula and checklist.
+- [AI skin analysis for skin clinics](https://cyphrskin.com/ai-skin-analysis-for-clinics/): How skin clinics can use AI skin analysis as a visual aid: images in three lights, scores beside them, and visits that can be compared. The doctor decides.
+- [AI skin analysis for skincare brands](https://cyphrskin.com/ai-skin-analysis-for-skincare-brands/): How a skincare brand could reach clients through AI skin analysis: a product is suggested when the scan shows it fits. What is planned, and what is not live.
+- [What is AI skin analysis?](https://cyphrskin.com/ai-skin-analysis/): AI skin analysis uses software to score facial images for texture, pores, pigmentation and more. See how it works, how accurate it is and what it can’t do.
+- [AI skin science: how light and AI read the skin](https://cyphrskin.com/ai-skin-science/): The science behind AI skin analysis: what visible, cross-polarised and UV light show, what research supports, and where AI scores can go wrong.
+- [VISIA skin analysis machine: what it does and how Cyphr Skin compares](https://cyphrskin.com/visia-skin-analysis-machine/): What the VISIA skin analysis machine measures, who makes it, and how it compares with Cyphr Skin for salons and clinics in India. Sources included.
+- [Skin analysis machine price in India: what you are paying for](https://cyphrskin.com/skin-analysis-machine-price-india/): What decides the price of a skin analysis machine in India: imaging, software, per-scan fees, training and warranty. Includes a cost calculator and checklist.
 - [About Cyphr Skin](https://cyphrskin.com/about/): Cyphr Skin was co-founded by Akanksha Jain and Manav Jain in Delhi NCR to make skin consultations clearer for salons, clinics and their clients.
 - [Contact Cyphr Skin](https://cyphrskin.com/contact/): Contact Cyphr Skin about an AI skin analysis machine for your salon or clinic. Message us on WhatsApp, call or email the team in Delhi NCR.
+
+## Short answers
+
+- What is an AI skin analysis machine? It photographs the face under controlled light, then software scores what the pictures show, such as texture, pores, pigmentation and redness. Salons use the report to explain a facial, and clinics use it as a visual aid. It supports a consultation and does not replace a doctor.
+- What is Cyphr Skin? Cyphr Skin is a Delhi NCR company that makes an AI skin analysis machine and software for salons and skin clinics.
+- Is Cyphr Skin the same as VISIA? No. VISIA is a separate product made by Canfield Scientific. Cyphr Skin is an independent alternative designed around salon consultations.
+- Is this the real machine? No. The machine that assembles on this page is a concept. The real design is still private. What it captures and what the report shows are described as they are.
+- Is it a medical device? Cyphr Skin offers it as support for cosmetic skin consultations. It is not presented as a diagnostic device.
+- How does a skin analysis machine work? It takes pictures of the face under more than one kind of light. Visible light shows the surface, cross-polarised light removes the shine so colour is easier to see, and ultraviolet light makes some substances glow. Software then scores what the pictures show.
+- Why don’t you show the real machine? The design is still private, so the pictures on this page are a concept. The light modes, the scores and the report are described as they are.
+- Is the Cyphr Skin machine a medical device? Cyphr Skin offers it as support for cosmetic skin consultations. It is not presented as a diagnostic device.
+- Can it recommend facials from our own menu? Yes. The software can suggest facials from a salon’s own services. Message us with your menu to agree the setup.
+- Do salon staff need medical training to use it? No medical training is needed for a cosmetic scan, but staff should be trained to run the machine, explain the report and refer medical concerns to a doctor.
+- Does a skin scanner increase salon revenue? It can help clients understand a recommendation, but no extra income is promised. In our salon pilot 45–50% of scans became facial bookings. This figure is founder-reported and results vary.
+- When is the best moment for a scan? Before a facial, or while hair colour develops if the client is comfortable. The report is most useful just before the client chooses a service.
+- Can AI skin analysis diagnose a skin condition? No. It scores how skin looks in photographs. A diagnosis needs a doctor, who considers history, examination and tests that a picture cannot provide.
+- Can a clinic use it for before-and-after pictures? Only when both visits match: the same light, the same position and the same skin preparation. If one of these changes, the pictures can differ although the skin has not.
+- Is Cyphr Skin an alternative to VISIA for clinics? For consultations, it can be. If you need 3D capture, volume measurements or ageing simulation, VISIA by Canfield Scientific is the better choice.
+- What should a clinic ask about patient photos? Where the photos are stored, who can see them, how long they are kept and how they are deleted. Ask every supplier, including us, for the answers in writing before you start.
+- Can skincare brands join now? Not yet. Salons come first. If you own a skincare brand, message us early, so we can talk about what your range answers and who it does not suit.
+- How would a product be matched to a client? By what the scan shows. A product would be suggested when a score or an area of the face points to the need it was made for, and the reason would stand beside it.
+- Who decides what the client buys? The client does, with advice from the salon. A suggestion in a report is not an instruction.
+- Is AI skin analysis safe? A scan takes photographs and does not touch or treat the skin beyond a chin or forehead rest. Some machines use a brief UV light, so follow the operator’s eye-protection instructions and mention any light sensitivity first.
+- Can AI skin analysis replace a dermatologist? No. It can support a cosmetic consultation, but a dermatologist considers history, examination and tests that an image cannot provide.
+- How should I prepare for a skin scan? Arrive with clean skin and no make-up, and ask the operator whether to skip sunscreen beforehand, because both can change how skin looks in the images.
+- What is AI skin science? It is the use of controlled skin imaging and artificial intelligence to estimate visible skin features such as pigmentation, pores and texture.
+- Is UV skin analysis the same as sun exposure? No. A skin scanner uses a short UV exposure to take a photo, not to tan or treat. Follow the operator’s eye-protection instructions and mention any light sensitivity.
+- What does cross-polarised light show on skin? It removes the shine from the surface, so brown and red below it are easier to see. That helps with uneven colour, dark spots and redness.
+- Why do pores glow under UV light? Substances called porphyrins, which are linked with oily, congested areas, glow orange-red under ultraviolet light. The glow does not count bacteria or diagnose acne.
+- What does a VISIA machine measure? Canfield lists spots, wrinkles, texture, pores, UV spots, brown spots, red areas and porphyrins.
+- What is an alternative to VISIA in India? Cyphr Skin is an India-based alternative for salons and skin clinics. It uses visible, cross-polarised and UV images with AI-assisted scoring, but it does not offer 3D imaging.
+- Does Cyphr Skin sell VISIA machines? No. Cyphr Skin sells only its own machine.
+- How much does a VISIA machine cost in India? Canfield does not list a price on its product page. Ask Canfield for an authorised seller and a written quote that includes tax, delivery, software and service.
+- Are there running costs after buying a skin analyser? Often, yes. Look for yearly software fees, charges per scan, replacement parts and paid support.
+- Who founded Cyphr Skin? Cyphr Skin was co-founded by Akanksha Jain and Manav Jain.
+- Where is Cyphr Skin based? Cyphr Skin is based in Delhi NCR, India.
+- Is Cyphr Skin connected with Cipher Skin in the USA? No. Cipher Skin is a motion-sensor company in Denver. We are a separate company that makes an AI skin analysis machine.
